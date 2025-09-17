@@ -1,0 +1,115 @@
+<style>
+
+* {
+    margin: 0.5;
+    padding: 0.5;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background-color: #b3d9ff; 
+    background-image: url('pawprints.jpg'); 
+    background-repeat: repeat;
+    background-size: 42px;
+    color: #333;
+    line-height: 1.6;
+}
+
+header {
+    background-color: #66b3ff;
+    color: white;
+    padding: 1.5em;
+    text-align: center;
+}
+
+header h1 {
+    font-size: 2.5em;
+    margin-bottom: 0.5em;
+}
+
+.first-img {
+	
+    width: 350px;
+    border-radius: 50%;
+    margin-top: 1em;
+
+}
+.second-img {
+	align-items: center;
+    width: auto; 
+    height: 400px; 
+    margin-left: 7em;
+			
+}
+.third-img {
+    width: auto;
+	height: 400px;
+    border-radius: 0%;
+    margin-left: 25em;
+			
+}
+main {
+    display: flex;
+    flex-direction: column;
+    padding: 2em;
+    gap: 2em;
+}
+
+section {
+    background-color: white;
+    padding: 1.5em;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+h2 {
+    color: #66b3ff;
+    margin-bottom: 0.5em;
+}
+
+ul {
+    margin-left: 1.5em;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 1em;
+	
+}
+
+table, th, td {
+    border: 1px solid #ddd;
+    padding: 8px;
+}
+
+th {
+    background-color: #66b3ff;
+    color: white;
+}
+td {
+	background-color:#9bc2e8;
+	color: white;
+}
+footer {
+    background-color: #66b3ff;
+    color: white;
+    text-align: center;
+    padding: 1em;
+    margin-top: 2em;
+}
+
+footer a {
+    color: #b3d9ff;
+    text-decoration: none;
+}
+
+footer a:hover {
+    text-decoration: underline;
+}
+ 
+.mcol { column-count: 2;
+        column-gap: 20px; 
+        column-rule: 2px #F48580 double;
+		}
